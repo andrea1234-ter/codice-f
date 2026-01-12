@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Generatore Codice Fiscale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Generatore Codice Fiscale</h2>
+
+    <label>Nome</label><br>
+    <input type="text" id="nome"><br><br>
+
+    <label>Cognome</label><br>
+    <input type="text" id="cognome"><br><br>
+
+    <label>Data di nascita</label><br>
+    <input type="date" id="data"><br><br>
+
+    <label>Sesso</label><br>
+    <select id="sesso">
+        <option value="">-- Seleziona --</option>
+        <option value="m">Maschio</option>
+        <option value="f">Femmina</option>
+    </select><br><br>
+
+    <label>Comune di nascita</label><br>
+    <input type="text" id="comune"><br><br>
+
+    <label>File comuni (.txt)</label><br>
+    <input type="file" id="file" accept=".txt"><br><br>
+
+    <button onclick="genera()">Genera Codice Fiscale</button>
+
+    <p id="errore"></p>
+    <p id="risultato"></p>
+
+<script src="script .js"></script>
+
+</body>
+</html>
